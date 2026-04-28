@@ -24,7 +24,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         exit;
 
     } catch (PDOException $e) {
-        // Log real error (for developers)
+        // Log real error (for developers)v
         error_log($e->getMessage());
 
         // Show generic message to user
