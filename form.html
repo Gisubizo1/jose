@@ -1,0 +1,95 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+      
+        input{
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            border: 4px;
+            width: 90%;
+            margin-bottom: 30px;
+            
+        }
+
+
+        
+        h3{
+            font-size: 20px;
+            padding: 20px;
+            color: white;
+        }
+          .login{
+            border: 1px solid ;
+            padding: 30px;
+            border-radius: 8px;
+            width: 200px;
+            text-align: center;
+            margin-left: 35%;
+            background-color: #115ee2;
+            margin-top: 10vh;
+            
+
+        }
+        input[type="submit"]{
+            width: 100%;
+        }
+        body{
+            background-color: rgb(58, 58, 136);
+        }
+        #register{
+               border: 1px solid ;
+            padding: 30px;
+            border-radius: 8px;
+            width: 200px;
+            text-align: center;
+            margin-left: 35%;
+            background-color: #115ee2;
+            margin-top: 10vh; 
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="login" class="login">
+        <form action="login.php" method="GET">
+            <h3>login</h3> 
+        <input type="text" id="fullName"name="fname" placeholder="fullName"required>
+        <input type="password" id="password" name="pwd" placeholder="Enter your password"required>
+        <input type="submit" value="login">
+       don't have an account? <a onclick="register()"  >register</a>
+        </form>
+    </div>
+    <div  id="register">
+        <form action="index.php" method="GET"> 
+        <h3>register</h3>
+        <input type="text"name="uname"placeholder="Enter your fullName"required>
+        <input type="password"name="pass"placeholder="create your password"required>
+        <input type="submit" value="register">
+        Have already registered? <a onclick="login()"  >Login</a>
+    </div>
+</form>
+</body>
+<script>
+    function register(){
+        document.getElementById("login").style.display ="none";
+        document.getElementById("register").style.display ="block";
+   } 
+    function login(){
+        document.getElementById("login").style.display ="block";
+        document.getElementById("register").style.display ="none";
+   } 
+
+</script>
+</html>
