@@ -277,6 +277,7 @@ a{
         <button onclick="showStudents()"  class="btn">Students</button>
         <button onclick="showTeachers()" class="btn">Teachers</button>
         <button  class="btn"><a href="api.php">weather app</a></button>
+        <button  class="btn"><a href="logout.php">logout</a></button>
      </div>
     </header>
     <main>
